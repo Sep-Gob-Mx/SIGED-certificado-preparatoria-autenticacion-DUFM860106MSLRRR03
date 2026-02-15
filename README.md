@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-DUFM860106MSLRRR03
+DUFM860106MSLRRR03
